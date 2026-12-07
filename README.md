@@ -175,6 +175,7 @@ MiniMind 以 Apache 2.0 协议完全开源、永久免费。赞助完全自愿�
 - chat_template全面支持Tool Calling和Reasoning标签（`<tool_call>`、`<think>`等）
 - 新增RLAIF完整章节、训练曲线对比、算法原理折叠说明
 - [SwanLab](https://swanlab.cn/)替代WandB（国内访问友好，API完全兼容）
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 17M+ structured CSV datasets via REST API and MCP.
 - 规范化所有代码 & 修复一些已知bugs
 
 </details>
